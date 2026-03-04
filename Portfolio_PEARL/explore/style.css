@@ -1,0 +1,149 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  transition: 0.3s ease;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-color);
+
+    /* Background Image */
+    background-image: url('background-clock.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* DARK MODE */
+body.dark {
+  background: #121212;
+}
+
+/* TOP BUTTONS */
+.top-buttons {
+  position: absolute;
+  top: 20px;
+  display: flex;
+  gap: 15px;
+}
+
+button, .back-btn {
+  padding: 8px 15px;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  font-size: 14px;
+  border-radius: 5px;
+}
+
+#modeToggle {
+  background: black;
+  color: white;
+}
+
+body.dark #modeToggle {
+  background: white;
+  color: black;
+}
+
+.back-btn {
+  background: #d60000;
+  color: white;
+}
+
+/* CLOCK */
+.clock-container {
+  text-align: center;
+}
+
+.clock {
+  width: 350px;
+  height: 350px;
+  background: #d60000;
+  border-radius: 50%;
+  position: relative;
+  box-shadow: 25px 25px 50px rgba(0,0,0,0.4);
+}
+
+/* NUMBERS */
+.number {
+  position: absolute;
+  color: white;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+/* Position numbers */
+.number12 { top: 15px; left: 50%; transform: translateX(-50%); }
+.number1 { top: 45px; right: 75px; }
+.number2 { top: 95px; right: 35px; }
+.number3 { top: 50%; right: 15px; transform: translateY(-50%); }
+.number4 { bottom: 95px; right: 35px; }
+.number5 { bottom: 45px; right: 75px; }
+.number6 { bottom: 15px; left: 50%; transform: translateX(-50%); }
+.number7 { bottom: 45px; left: 75px; }
+.number8 { bottom: 95px; left: 35px; }
+.number9 { top: 50%; left: 15px; transform: translateY(-50%); }
+.number10 { top: 95px; left: 35px; }
+.number11 { top: 45px; left: 75px; }
+
+/* NEEDLES */
+.needle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform-origin: bottom center;
+  transform: translate(-50%, -100%) rotate(0deg);
+  border-radius: 10px;
+}
+
+.hour {
+  height: 80px;
+  width: 8px;
+  background: white;
+}
+
+.minute {
+  height: 120px;
+  width: 6px;
+  background: white;
+}
+
+.second {
+  height: 140px;
+  width: 3px;
+  background: black;
+}
+
+.center-point {
+  width: 15px;
+  height: 15px;
+  background: white;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* DATE */
+.date {
+  margin-top: 25px;
+  font-size: 18px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: #333;
+}
+
+body.dark .date {
+  color: white;
+}
